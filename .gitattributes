@@ -1,0 +1,5 @@
+# nbconvert embeds third-party CSS in the generated reading copy.
+# Keep that output out of source-language statistics and source-style checks.
+report.html linguist-generated=true -whitespace
+# Result manifests bind the exact CSV bytes, including recorded CRLF endings.
+files/**/*.csv -text whitespace=cr-at-eol
