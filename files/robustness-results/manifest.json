@@ -1,0 +1,25 @@
+{
+  "analysis": "Sensitivity of archived RMSLE comparisons to evaluation origins.",
+  "source": {
+    "manifest_sha256": "c9bb3fd6237e603ae9ca108701310d44fe9526de10f510cbd5c9c13994797a7c",
+    "scores_sha256": "fc4d8e1db730817016329d1ac2a8fc33a1f34abe0a7c113e56002a4054c3b955",
+    "evaluation_folds": [
+      "evaluation_1",
+      "evaluation_2",
+      "evaluation_3"
+    ]
+  },
+  "comparisons": {
+    "promotion_schedule": "global_hgb_historical_promotion",
+    "foundation_model": "t0_beta_promotion",
+    "seasonal_baseline": "seasonal_naive"
+  },
+  "candidate_model": "global_hgb_future_promotion",
+  "pooling": "Square root of row-count-weighted mean squared log error.",
+  "interpretation": "Each omitted-origin result recomputes the pooled comparison on the remaining origins. These descriptive results concern sensitivity across the observed windows and their forecast rows.",
+  "artifact_sha256": {
+    "per-origin.csv": "e98236e9edbd4ef8c7bdc4be5b57b8db9427c5d3c3e276b6d75a69221d973a4c",
+    "leave-one-out.csv": "c4b8a05913f9075ae5971677a767a43a95a0ec3d6516b2c52d3749f54969bfab",
+    "summary.csv": "e47d53680929fd129daa6ab186fc6cd72b6913f9d3c904dcd8c15a1f6b63ad46"
+  }
+}

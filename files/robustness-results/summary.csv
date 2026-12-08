@@ -1,0 +1,4 @@
+comparison,reference_model,candidate_model,evaluation_origins,n,reference_rmsle,candidate_rmsle,delta_rmsle,relative_gain_pct,wins,ties,losses,leave_one_out_gain_min_pct,leave_one_out_gain_max_pct
+promotion_schedule,global_hgb_historical_promotion,global_hgb_future_promotion,3,85536,0.4266199440535796,0.4163621153324132,-0.010257828721166429,2.4044419076380885,3,0,0,2.122689891793761,2.771295173512278
+foundation_model,t0_beta_promotion,global_hgb_future_promotion,3,85536,0.42565096058318885,0.4163621153324132,-0.009288845250775668,2.182268128338982,3,0,0,1.8722439364598054,2.3414151240624514
+seasonal_baseline,seasonal_naive,global_hgb_future_promotion,3,85536,0.561048837687378,0.4163621153324132,-0.14468672235496483,25.788614579678658,3,0,0,23.900522297713277,28.16293005086856

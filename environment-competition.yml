@@ -1,0 +1,15 @@
+name: econ481-store-sales-competition
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.15
+  - pip
+  - pip:
+      - numpy==2.5.5
+      - pandas==2.2.3
+      - scipy==1.18.1
+      - scikit-learn==1.6.1
+      - lightgbm==4.7.0
+      - matplotlib==3.10.0
+# The V3 tree and blend commands reuse the frozen t0 forecasts from the main
+# environment; this environment does not download or refit the foundation model.

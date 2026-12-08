@@ -12,6 +12,7 @@ __pycache__/
 # Environment
 .env
 .venv/
+.venv-competition/
 env/
 venv/
 
@@ -29,3 +30,8 @@ Thumbs.db
 dist/
 build/
 *.egg-info/
+
+# Kaggle downloads and local experiment outputs
+/data/raw/
+/results/
+/tmp/pdfs/
